@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "title": "Love is a Long Road",
+    "artist": "Tom Petty",
+    "image": "https://res.cloudinary.com/dnhemctjl/image/upload/v1765745348/Tom_Petty_Full_Moon_Fever_fiwmqz.jpg",
+    "audio": "https://res.cloudinary.com/dnhemctjl/video/upload/v1765746117/tom-petty-love-is-a-long-road_gouv5m.webm"
+  },
+  {
+    "id": "2",
+    "title": "Hot Together",
+    "artist": "Pointer Sisters",
+    "image": "https://res.cloudinary.com/dnhemctjl/image/upload/v1765745449/Hottogetherpointersisters_nla02z.jpg",
+    "audio": "https://res.cloudinary.com/dnhemctjl/video/upload/v1765745964/the-pointer-sisters-hot-together_refwku.webm"
+  },
+  {
+    "id": "69",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "image": "https://res.cloudinary.com/dnhemctjl/image/upload/v1765744373/The_Weeknd_-_Blinding_Lights_uayfxd.png",
+    "audio": "https://res.cloudinary.com/dnhemctjl/video/upload/v1765746123/the-weeknd-blinding-lights_wh4qqi.webm"
+  }
+]
